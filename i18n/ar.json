@@ -1,0 +1,145 @@
+{
+  "common": {
+    "appName": "بيكو",
+    "loading": "جاري التحميل...",
+    "currency": "ج.م",
+    "add": "إضافة",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "search": "بحث",
+    "close": "إغلاق",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "viewAll": "عرض الكل",
+    "noResults": "لا توجد نتائج",
+    "error": "حدث خطأ",
+    "success": "تم بنجاح"
+  },
+  "store": {
+    "loading": "جاري تحميل المتجر...",
+    "storeClosed": "المتجر مغلق مؤقتاً",
+    "storeClosedDesc": "المتجر غير متاح حالياً. يرجى المحاولة لاحقاً.",
+    "features": {
+      "fastDelivery": "توصيل سريع",
+      "qualityGuarantee": "ضمان الجودة",
+      "securePayment": "دفع آمن"
+    },
+    "tabs": {
+      "home": "الرئيسية",
+      "categories": "الأقسام",
+      "favorites": "المفضلة",
+      "cart": "السلة",
+      "all": "الكل",
+      "products": "منتجات",
+      "services": "خدمات"
+    },
+    "search": {
+      "placeholder": "ابحث عن منتج..."
+    },
+    "flashDeals": "عروض خاطفة",
+    "featuredProducts": "منتجات مميزة",
+    "allProducts": "جميع المنتجات",
+    "product": {
+      "view": "عرض",
+      "addToCart": "إضافة",
+      "addToCartWithPrice": "إضافة للسلة — {{price}} {{currency}}",
+      "unavailable": "غير متوفر",
+      "outOfStock": "نفذ الكمية",
+      "lastStock": "آخر الكمية",
+      "quantity": "الكمية",
+      "description": "وصف المنتج"
+    },
+    "stock": {
+      "available": "متوفر",
+      "outOfStock": "نفذ",
+      "lowStock": "أوشك على النفاذ",
+      "service": "متوفر"
+    },
+    "cart": {
+      "title": "سلة التسوق",
+      "empty": "السلة فارغة",
+      "emptyDesc": "أضف منتجات للبدء في التسوق",
+      "total": "الإجمالي",
+      "orderWhatsApp": "طلب عبر واتساب",
+      "clearCart": "تفريغ السلة"
+    },
+    "favorites": {
+      "empty": "لا توجد منتجات في المفضلة"
+    },
+    "categories": {
+      "empty": "لا توجد تصنيفات"
+    },
+    "products": {
+      "empty": "لا توجد منتجات",
+      "emptyHint": "جرب البحث بكلمات أخرى أو تصفح الأقسام"
+    },
+    "timer": {
+      "endsAtMidnight": "ينتهي عند منتصف الليل",
+      "hours": "س",
+      "minutes": "د",
+      "seconds": "ث"
+    },
+    "floatingActions": {
+      "whatsapp": "تواصل عبر واتساب",
+      "scrollTop": "الرجوع للأعلى",
+      "cart": "سلة التسوق"
+    },
+    "order": {
+      "newOrder": "طلب جديد",
+      "totalLabel": "الإجمالي"
+    },
+    "footer": {
+      "address": "العنوان",
+      "phone": "الهاتف"
+    }
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "لوحة التحكم",
+      "pos": "نقطة البيع",
+      "products": "المنتجات",
+      "customers": "العملاء",
+      "invoices": "الفواتير",
+      "returns": "المرتجعات",
+      "reservations": "الحجوزات",
+      "expenses": "المصروفات",
+      "suppliers": "الموردين",
+      "inventory": "المخزون",
+      "discountCodes": "أكواد الخصم",
+      "reports": "التقارير",
+      "notifications": "الإشعارات",
+      "settings": "الإعدادات",
+      "storeBanners": "بانرات المتجر",
+      "storeSections": "أقسام المتجر",
+      "visualBuilder": "المحرر المرئي",
+      "users": "المستخدمين",
+      "auditLog": "سجل التدقيق"
+    },
+    "roles": {
+      "admin": "مدير",
+      "cashier": "كاشير",
+      "manager": "مدير فرعي",
+      "user": "مستخدم"
+    }
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "loginError": "خطأ في تسجيل الدخول",
+    "systemName": "نظام نقاط البيع"
+  },
+  "errors": {
+    "pageNotFound": "الصفحة غير موجودة",
+    "backToStore": "العودة للمتجر",
+    "backToHome": "العودة للرئيسية"
+  },
+  "seo": {
+    "storeTitle": "{{storeName}} — متجر إلكتروني",
+    "storeDescription": "تسوق أفضل المنتجات والخدمات من {{storeName}}. توصيل سريع وأسعار منافسة.",
+    "posTitle": "{{storeName}} — نقطة البيع",
+    "loginTitle": "{{storeName}} — تسجيل الدخول"
+  }
+}

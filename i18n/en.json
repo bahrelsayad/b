@@ -1,0 +1,145 @@
+{
+  "common": {
+    "appName": "Bico",
+    "loading": "Loading...",
+    "currency": "EGP",
+    "add": "Add",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "viewAll": "View All",
+    "noResults": "No results found",
+    "error": "An error occurred",
+    "success": "Success"
+  },
+  "store": {
+    "loading": "Loading store...",
+    "storeClosed": "Store Temporarily Closed",
+    "storeClosedDesc": "The store is currently unavailable. Please try again later.",
+    "features": {
+      "fastDelivery": "Fast Delivery",
+      "qualityGuarantee": "Quality Guarantee",
+      "securePayment": "Secure Payment"
+    },
+    "tabs": {
+      "home": "Home",
+      "categories": "Categories",
+      "favorites": "Favorites",
+      "cart": "Cart",
+      "all": "All",
+      "products": "Products",
+      "services": "Services"
+    },
+    "search": {
+      "placeholder": "Search for a product..."
+    },
+    "flashDeals": "Flash Deals",
+    "featuredProducts": "Featured Products",
+    "allProducts": "All Products",
+    "product": {
+      "view": "View",
+      "addToCart": "Add",
+      "addToCartWithPrice": "Add to Cart — {{price}} {{currency}}",
+      "unavailable": "Unavailable",
+      "outOfStock": "Out of Stock",
+      "lastStock": "Last Stock",
+      "quantity": "Quantity:",
+      "description": "Product Description"
+    },
+    "stock": {
+      "available": "Available",
+      "outOfStock": "Out of Stock",
+      "lowStock": "Low Stock",
+      "service": "Available"
+    },
+    "cart": {
+      "title": "Shopping Cart",
+      "empty": "Cart is Empty",
+      "emptyDesc": "Add products to start shopping",
+      "total": "Total",
+      "orderWhatsApp": "Order via WhatsApp",
+      "clearCart": "Clear Cart"
+    },
+    "favorites": {
+      "empty": "No favorite products yet"
+    },
+    "categories": {
+      "empty": "No categories available"
+    },
+    "products": {
+      "empty": "No products found",
+      "emptyHint": "Try different search terms or browse categories"
+    },
+    "timer": {
+      "endsAtMidnight": "Ends at midnight",
+      "hours": "h",
+      "minutes": "m",
+      "seconds": "s"
+    },
+    "floatingActions": {
+      "whatsapp": "Contact via WhatsApp",
+      "scrollTop": "Scroll to Top",
+      "cart": "Shopping Cart"
+    },
+    "order": {
+      "newOrder": "New Order",
+      "totalLabel": "Total"
+    },
+    "footer": {
+      "address": "Address",
+      "phone": "Phone"
+    }
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "pos": "Point of Sale",
+      "products": "Products",
+      "customers": "Customers",
+      "invoices": "Invoices",
+      "returns": "Returns",
+      "reservations": "Reservations",
+      "expenses": "Expenses",
+      "suppliers": "Suppliers",
+      "inventory": "Inventory",
+      "discountCodes": "Discount Codes",
+      "reports": "Reports",
+      "notifications": "Notifications",
+      "settings": "Settings",
+      "storeBanners": "Store Banners",
+      "storeSections": "Store Sections",
+      "visualBuilder": "Visual Builder",
+      "users": "Users",
+      "auditLog": "Audit Log"
+    },
+    "roles": {
+      "admin": "Admin",
+      "cashier": "Cashier",
+      "manager": "Manager",
+      "user": "User"
+    }
+  },
+  "auth": {
+    "login": "Sign In",
+    "email": "Email",
+    "password": "Password",
+    "loginError": "Login Error",
+    "systemName": "Point of Sale System"
+  },
+  "errors": {
+    "pageNotFound": "Page Not Found",
+    "backToStore": "Back to Store",
+    "backToHome": "Back to Home"
+  },
+  "seo": {
+    "storeTitle": "{{storeName}} — Online Store",
+    "storeDescription": "Shop the best products and services from {{storeName}}. Fast delivery and competitive prices.",
+    "posTitle": "{{storeName}} — Point of Sale",
+    "loginTitle": "{{storeName}} — Sign In"
+  }
+}

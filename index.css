@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ═══════════════════════════════════════════════════════════════
+   BICO DESIGN TOKENS
+   All colors are HSL space-separated values consumed via:
+     hsl(var(--token)) in tailwind.config.ts
+   ═══════════════════════════════════════════════════════════════ */
+
+@layer base {
+  /* ── Admin Panel: Light Mode ── */
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 210 50% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 50% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 50% 10%;
+
+    --primary: 174 62% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 20% 94%;
+    --secondary-foreground: 210 50% 10%;
+
+    --muted: 210 15% 93%;
+    --muted-foreground: 210 10% 45%;
+
+    --accent: 42 95% 55%;
+    --accent-foreground: 210 50% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 72% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 50% 10%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 174 62% 38%;
+
+    --radius: 0.625rem;
+
+    /* Sidebar (always dark) */
+    --sidebar-background: 210 40% 12%;
+    --sidebar-foreground: 210 15% 85%;
+    --sidebar-primary: 174 62% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 35% 18%;
+    --sidebar-accent-foreground: 210 15% 85%;
+    --sidebar-border: 210 30% 20%;
+    --sidebar-ring: 174 62% 45%;
+
+    /* ── Store Theme (defaults, overridden by StoreThemeProvider) ── */
+    --store-primary: 174 62% 38%;
+    --store-primary-foreground: 0 0% 100%;
+    --store-primary-hover: 174 62% 33%;
+    --store-secondary: 210 20% 94%;
+    --store-secondary-foreground: 210 50% 10%;
+    --store-accent: 42 95% 55%;
+    --store-accent-foreground: 210 50% 10%;
+    --store-background: 210 20% 98%;
+    --store-foreground: 210 50% 10%;
+    --store-card: 0 0% 100%;
+    --store-card-foreground: 210 50% 10%;
+    --store-muted: 210 15% 93%;
+    --store-muted-foreground: 210 10% 45%;
+    --store-border: 210 20% 90%;
+    --store-ring: 174 62% 38%;
+    --store-radius: 0.625rem;
+
+    /* ── Chart Palette (semantic, 8 colors) ── */
+    --chart-1: 174 62% 38%;   /* teal — primary */
+    --chart-2: 38 92% 50%;    /* amber */
+    --chart-3: 217 91% 60%;   /* blue */
+    --chart-4: 0 84% 60%;     /* red */
+    --chart-5: 263 70% 58%;   /* violet */
+    --chart-6: 187 92% 42%;   /* cyan */
+    --chart-7: 142 72% 40%;   /* green */
+    --chart-8: 330 81% 60%;   /* pink */
+  }
+
+  /* ── Admin Panel: Dark Mode (class="dark" on <html>) ── */
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 20% 92%;
+
+    --card: 222 47% 12%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 222 47% 12%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 174 62% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 32% 17%;
+    --secondary-foreground: 210 20% 92%;
+
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 42 95% 60%;
+    --accent-foreground: 210 20% 92%;
+
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 72% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 210 20% 92%;
+
+    --border: 217 32% 22%;
+    --input: 217 32% 22%;
+    --ring: 174 62% 45%;
+
+    /* Sidebar dark mode (slightly lighter than page bg) */
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 210 15% 85%;
+    --sidebar-primary: 174 62% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 32% 14%;
+    --sidebar-accent-foreground: 210 15% 85%;
+    --sidebar-border: 217 32% 18%;
+    --sidebar-ring: 174 62% 50%;
+
+    /* Chart palette in dark mode (slightly brighter) */
+    --chart-1: 174 62% 50%;
+    --chart-2: 38 92% 58%;
+    --chart-3: 217 91% 65%;
+    --chart-4: 0 84% 65%;
+    --chart-5: 263 70% 65%;
+    --chart-6: 187 92% 50%;
+    --chart-7: 142 72% 50%;
+    --chart-8: 330 81% 65%;
+  }
+
+  /* ── Store Dark Mode (class="store-dark" on store container) ── */
+  .store-dark {
+    --store-background: 222 47% 8%;
+    --store-foreground: 210 20% 92%;
+    --store-card: 222 47% 12%;
+    --store-card-foreground: 210 20% 92%;
+    --store-secondary: 217 32% 17%;
+    --store-secondary-foreground: 210 20% 92%;
+    --store-muted: 217 32% 17%;
+    --store-muted-foreground: 215 20% 65%;
+    --store-border: 217 32% 22%;
+    --store-primary: 174 62% 50%;
+    --store-primary-hover: 174 62% 55%;
+    --store-ring: 174 62% 50%;
+    --store-accent: 42 95% 60%;
+    --store-accent-foreground: 210 20% 92%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-background text-foreground font-cairo antialiased;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   UTILITY CLASSES
+   ═══════════════════════════════════════════════════════════════ */
+
+@layer utilities {
+  .glass {
+    @apply bg-card/80 backdrop-blur-sm border border-border/50;
+  }
+  .safe-area-pb {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ── Announcement bar marquee ── */
+  @keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+  .animate-marquee {
+    animation: marquee 20s linear infinite;
+  }
+  @keyframes marquee-rtl {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  .animate-marquee-rtl {
+    animation: marquee-rtl 20s linear infinite;
+  }
+
+  /* ── Toast slide-down ── */
+  @keyframes slide-down {
+    0% { transform: translateY(-100%); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  .animate-slide-down {
+    animation: slide-down 0.3s ease-out;
+  }
+
+  /* ── Discount badge pulse ── */
+  @keyframes bounce-once {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+  }
+  .animate-bounce-once {
+    animation: bounce-once 0.5s ease-in-out;
+  }
+
+  /* ── Content fade-in ── */
+  @keyframes fade-in {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in {
+    animation: fade-in 0.4s ease-out;
+  }
+
+  /* ── Cart drawer slide-up ── */
+  @keyframes slide-up {
+    0% { transform: translateY(100%); }
+    100% { transform: translateY(0); }
+  }
+  .animate-slide-up {
+    animation: slide-up 0.35s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+}
